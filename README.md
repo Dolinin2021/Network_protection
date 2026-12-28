@@ -25,7 +25,7 @@
 
 Логи Fail2Ban (/var/log/fail2ban.log и fail2ban-client status sshd)
 
-<img width="1031" height="480" alt="изображение" src="https://github.com/user-attachments/assets/042ff459-c6de-4160-8e25-d2580db8c2a0" />
+<img width="1022" height="483" alt="изображение" src="https://github.com/user-attachments/assets/41e8d385-7eb0-419d-9424-548a95ff8aae" />
 
 В логах Fail2Ban присутствуют только записи о запуске службы и активации изолятора (jail) sshd. Срабатываний блокировки (Ban) в отношении IP-адреса 172.17.0.3 не зафиксировано (Currently banned: 0). \
 
